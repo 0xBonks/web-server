@@ -1,8 +1,6 @@
 # Assembly Web Server
 
-## Syscall Overview
-
-### Socket
+**Syscall Overview**
 
 |Syscall|rax|rdi|rsi|rdx|
 |-|-|-|-|-|
